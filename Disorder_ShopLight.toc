@@ -1,6 +1,7 @@
 ## Interface: 16001
-## Title: HideShopLight
+## Title: Disorder - Shop Light
+## Category: Disorder
 ## Notes: Hides the new-products light on the Shop button.
 ## Version: 1.0.0
 
-HideShopLight.lua
+ShopLight.lua

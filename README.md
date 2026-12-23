@@ -1,4 +1,4 @@
-# HideShopLight
+# Disorder - Shop Light
 
 A World of Warcraft: Forever addon that hides the light on the Shop button that says there are new products.
 
@@ -6,7 +6,7 @@ The Shop button itself still works. The lights on other buttons are left alone, 
 
 ## Install
 
-Copy or symlink this folder into `World of Warcraft/_forever_/Interface/AddOns/HideShopLight`, then type `/reload` or restart the game.
+Copy or symlink this folder into `World of Warcraft/_forever_/Interface/AddOns/Disorder_ShopLight`, then type `/reload` or restart the game.
 
 ## Compatibility
 
